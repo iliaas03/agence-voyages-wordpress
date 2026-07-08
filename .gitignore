@@ -1,0 +1,25 @@
+# Cœur de WordPress (téléchargé depuis wordpress.org, non modifié pour ce projet)
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/wp-*.php
+wordpress/index.php
+wordpress/license.txt
+wordpress/readme.html
+wordpress/xmlrpc.php
+
+# Configuration locale (contient des identifiants et clés secrètes)
+wordpress/wp-config.php
+wordpress/wp-config-sample.php
+
+# Extensions et médias (générés/installés, non versionnés)
+wordpress/wp-content/plugins/
+wordpress/wp-content/uploads/
+wordpress/wp-content/index.php
+
+# Logs et fichiers temporaires
+wordpress/wp-content/debug.log
+*.log
+
+# Système
+Thumbs.db
+.DS_Store
